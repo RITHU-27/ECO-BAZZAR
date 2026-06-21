@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page - E-Waste Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4fff4;
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .product {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+        .product img {
+            width: 300px;
+            border-radius: 10px;
+        }
+        .product-info {
+            flex: 1;
+        }
+        .product-info h2 {
+            color: #2e7d32;
+        }
+        .product-info p {
+            margin: 10px 0;
+        }
+        .price {
+            font-size: 20px;
+            color: #388e3c;
+            font-weight: bold;
+        }
+        .buttons {
+            margin-top: 15px;
+        }
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+            font-size: 16px;
+        }
+        .add-to-cart {
+            background-color: #ffa000;
+            color: white;
+        }
+        .add-to-cart:hover {
+            background-color: #ff8f00;
+        }
+        .buy-now {
+            background-color: #388e3c;
+            color: white;
+        }
+        .buy-now:hover {
+            background-color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Product Details</h1>
+</header>
+
+<div class="container">
+    <div class="product">
+        <img src="https://via.placeholder.com/300" alt="Product Image">
+        <div class="product-info">
+            <h2>Recycled Laptop</h2>
+            <p>High-quality refurbished laptop with a 6-month warranty. Perfect for students and professionals who care about sustainability.</p>
+            <p class="price">₹25,000</p>
+            <div class="buttons">
+                <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+                <button class="buy-now" onclick="buyNow()">Buy Now</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function addToCart() {
+        alert("✅ Item has been added to your cart!");
+    }
+
+    function buyNow() {
+        alert("🛒 Redirecting to checkout...");
+        // You can replace with checkout page redirection
+        // window.location.href = "checkout.html";
+    }
+</script>
+
+</body>
+</html>

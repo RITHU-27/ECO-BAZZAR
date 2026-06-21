@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoBazaar</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #6BBF59;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        /* Right side container (links + menu) */
+        .right-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hamburger Menu */
+        .menu-icon {
+            font-size: 26px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: white;
+        }
+
+        /* Dropdown Menu */
+        .dropdown {
+            position: absolute;
+            top: 70px;
+            right: 50px;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            border-radius: 5px;
+            overflow: hidden;
+            display: none;
+            flex-direction: column;
+            min-width: 180px;
+        }
+
+        .dropdown a {
+            padding: 12px 16px;
+            text-decoration: none;
+            color: #333;
+            display: block;
+        }
+
+        .dropdown a:hover {
+            background-color: #eef7ee;
+            color: #6BBF59;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: white;
+            padding: 60px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .hero-text {
+            max-width: 50%;
+        }
+
+        .hero-text h2 {
+            font-size: 2.5rem;
+            color: #6BBF59;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+
+        .hero-text button {
+            background-color: #6BBF59;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .hero-text button:hover {
+            background-color: #4d9141;
+        }
+
+        .hero img {
+            max-width: 45%;
+            border-radius: 10px;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 50px;
+            text-align: center;
+            background-color: #eef7ee;
+        }
+
+        .features h3 {
+            font-size: 2rem;
+            color: #6BBF59;
+            margin-bottom: 30px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .feature h4 {
+            margin-top: 0;
+            color: #6BBF59;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #6BBF59;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Floating AI Button */
+        .ai-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #6BBF59;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>EcoBazaar</h1>
+
+        <div class="right-header">
+            <!-- Main Nav Links -->
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.php">Login</a>
+            </nav>
+
+            <!-- Hamburger Menu Button -->
+            <button class="menu-icon" onclick="toggleMenu()">☰</button>
+        </div>
+
+        <!-- Dropdown Menu -->
+        <div class="dropdown" id="menuDropdown">
+            <a href="resell.html">Resell</a>
+            <a href="recycle.html">Recycle</a>
+            <a href="reward.html">Rewards</a>
+            <a href="about.html">About Us</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Promote Circular Electronics</h2>
+            <p>Resell functional electronics or recycle unusable devices through one platform. Join us in reducing e-waste and making sustainable choices.</p>
+            <button onclick="window.location.href='buy.html'">Buy Green</button>
+        </div>
+        <img src="https://via.placeholder.com/500x300" alt="EcoBazaar Image">
+    </section>
+
+    <section class="features">
+        <h3>Why Choose EcoBazaar?</h3>
+        <div class="feature-grid">
+            <div class="feature">
+                <h4>AI Condition Checks</h4>
+                <p>Smart evaluation of your electronics for resale value.</p>
+            </div>
+            <div class="feature">
+                <h4>Doorstep Pickup</h4>
+                <p>Convenient and safe pickup for resale or recycling.</p>
+            </div>
+            <div class="feature">
+                <h4>Eco Rewards</h4>
+                <p>Earn points for every sustainable action you take.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 EcoBazaar. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Floating AI Button -->
+    <button class="ai-btn" onclick="window.location.href='ai-chat.html'">💬</button>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menuDropdown');
+            menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoBazaar - Resell Item</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e9f7ec;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .container {
+            max-width: 600px;
+            background: white;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2e7d32;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        input[type="text"], input[type="number"], textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #b2dfdb;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        input[type="file"] {
+            margin-top: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #4caf50;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #388e3c;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: #388e3c;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>EcoBazaar - Resell Your Item</header>
+
+<div class="container">
+    <h2>List Your Product</h2>
+    <form action="#" method="post" enctype="multipart/form-data">
+        <label for="productImage">Upload Image</label>
+        <input type="file" id="productImage" name="productImage" accept="image/*" required>
+
+        <label for="title">Product Title</label>
+        <input type="text" id="title" name="title" placeholder="Enter product name" required>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" placeholder="Enter product details" required></textarea>
+
+        <label for="price">Price (₹)</label>
+        <input type="number" id="price" name="price" placeholder="Enter selling price" required>
+
+        <label for="category">Category</label>
+        <select id="category" name="category" required>
+            <option value="">--Select Category--</option>
+            <option value="electronics">Electronics</option>
+            <option value="furniture">Furniture</option>
+            <option value="books">Books</option>
+            <option value="clothing">Clothing</option>
+            <option value="others">Others</option>
+        </select>
+
+        <button type="submit">Submit Listing</button>
+    </form>
+    <a href="index.html" class="back-link">← Back to Home</a>
+</div>
+
+</body>
+</html>

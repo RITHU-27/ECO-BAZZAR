@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Tracking - E-Waste</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4fff4;
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+        }
+        input[type="text"] {
+            width: 70%;
+            padding: 10px;
+            margin-right: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #388e3c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2e7d32;
+        }
+        .status {
+            margin-top: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .status h3 {
+            color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Track Your Product</h1>
+</header>
+
+<div class="container">
+    <p>Enter your Tracking ID to check the status of your resell or recycle product.</p>
+    <input type="text" id="trackingId" placeholder="Enter Tracking ID">
+    <button onclick="trackProduct()">Track</button>
+
+    <div class="status" id="statusBox" style="display:none;">
+        <h3>Status:</h3>
+        <p id="statusText"></p>
+    </div>
+</div>
+
+<script>
+    function trackProduct() {
+        const trackingId = document.getElementById("trackingId").value.trim();
+        const statusBox = document.getElementById("statusBox");
+        const statusText = document.getElementById("statusText");
+
+        if (trackingId === "") {
+            alert("Please enter a Tracking ID.");
+            return;
+        }
+
+        // Sample tracking statuses (replace with backend API later)
+        const sampleData = {
+            "RES123": "Product picked up from seller and on the way to warehouse.",
+            "RES456": "Product inspected, awaiting payment to seller.",
+            "REC789": "E-waste item received and is being processed for recycling.",
+            "REC101": "Recycling completed. Components sent for reuse."
+        };
+
+        if (sampleData[trackingId]) {
+            statusText.textContent = sampleData[trackingId];
+        } else {
+            statusText.textContent = "Tracking ID not found. Please check and try again.";
+        }
+
+        statusBox.style.display = "block";
+    }
+</script>
+
+</body>
+</html>
